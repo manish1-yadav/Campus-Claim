@@ -1,0 +1,18 @@
+{
+  "name": "campus-claim",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "install:all": "npm install --workspaces",
+    "dev:server": "npm run dev -w server",
+    "start:client": "npm start -w client",
+    "start": "concurrently \"npm run dev -w server\" \"npm start -w client\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
